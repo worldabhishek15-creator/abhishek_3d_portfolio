@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Abhishek Kumar — Cybersecurity and SOC Analyst portfolio.">
+  <title>Abhishek Kumar | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Abhishek Kumar home"><span class="brand-mark">AK</span><span>ABHISHEK<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#certificates">Certificates</a><a href="#recommendations">Recommendations</a>
+      <a class="nav-cta" href="#contact">Let's connect <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <canvas id="network-canvas" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> CYBERSECURITY • SOC OPERATIONS • THREAT DETECTION</div>
+        <p class="hero-kicker">Hello, I'm</p>
+        <h1>Abhishek<br><span>Kumar<span class="outline-dot">.</span></span></h1>
+        <div class="role-line"><span class="typing-prefix">I work on</span> <span id="rotating-role">security monitoring</span><span class="cursor">|</span></div>
+        <p class="hero-intro">Aspiring SOC Analyst focused on turning security signals into meaningful investigations. Curious by nature, hands-on by practice.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
+          <a class="button button-ghost" href="assets/Abhishek-Resume.pdf" target="_blank" rel="noreferrer">View résumé <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span><i></i> OPEN TO CYBERSECURITY OPPORTUNITIES</span><span>NEW DELHI, INDIA</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-frame">
+          <div class="profile-top"><span>IDENTITY / 001</span><span class="live-dot">● ONLINE</span></div>
+          <img src="assets/abhishek-profile.png" alt="Portrait of Abhishek Kumar">
+          <div class="profile-bottom"><div><strong>ABHISHEK KUMAR</strong><small>CYBERSECURITY ENTHUSIAST</small></div><span class="shield">⬡</span></div>
+        </div>
+        <div class="float-chip chip-one"><span class="chip-icon">⌁</span><div><b>400+</b><small>Hands-on labs</small></div></div>
+        <div class="float-chip chip-two"><span class="chip-icon">◈</span><div><b>SOC</b><small>Blue team focus</small></div></div>
+        <div class="float-chip chip-three"><span class="chip-icon">⌘</span><div><b>SIEM</b><small>Wazuh · Splunk</small></div></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-label">01 / ABOUT ME</div>
+      <div class="about-grid">
+        <div><h2>Security-minded.<br><span class="gradient-text">Always learning.</span></h2></div>
+        <div class="about-copy"><p class="lead">I’m an aspiring Security Operations Center (SOC) Analyst with hands-on exposure to security monitoring, threat detection, log analysis, and incident investigation.</p><p>I’m familiar with SIEM platforms including Splunk, IBM QRadar, Microsoft Sentinel, and Wazuh. I keep building practical skills through TryHackMe, with 400+ completed labs across Blue Team, Red Team, and other security-focused learning paths.</p><p>My approach is simple: stay curious, validate evidence, document clearly, and keep improving.</p>
+          <div class="stats"><div><strong>400<span>+</span></strong><small>TRYHACKME LABS</small></div><div><strong>4</strong><small>CERTIFICATES</small></div><div><strong>2026</strong><small>CYBERSECURITY JOURNEY</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap skills-section" id="skills">
+      <div class="section-heading"><div><div class="section-label">02 / TOOLKIT</div><h2>Skills & <span class="gradient-text">technologies</span></h2></div><p>A growing toolkit for monitoring, investigating, and understanding security events.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card tilt"><span class="skill-number">01</span><div class="skill-symbol">◉</div><h3>SIEM & Monitoring</h3><p>Security event monitoring, alert triage, log analysis, and detection.</p><div class="tags"><span>Splunk</span><span>Wazuh</span><span>IBM QRadar</span><span>Microsoft Sentinel</span><span>ELK Stack</span></div></article>
+        <article class="skill-card tilt"><span class="skill-number">02</span><div class="skill-symbol">⌁</div><h3>Security Tools</h3><p>Network visibility, endpoint telemetry, scanning, and security testing.</p><div class="tags"><span>Wireshark</span><span>Sysmon</span><span>Nmap</span><span>Metasploit</span><span>Snort</span><span>Nessus</span><span>Defender</span></div></article>
+        <article class="skill-card tilt"><span class="skill-number">03</span><div class="skill-symbol">⌘</div><h3>Systems & Scripting</h3><p>Working across operating systems and using scripts and queries to explore data.</p><div class="tags"><span>Windows</span><span>Linux</span><span>Kali Linux</span><span>Python</span><span>SQL</span><span>SPL</span><span>PowerShell</span></div></article>
+        <article class="skill-card tilt"><span class="skill-number">04</span><div class="skill-symbol">⬡</div><h3>Security Concepts</h3><p>Core defensive security concepts and structured investigation workflows.</p><div class="tags"><span>Threat Detection</span><span>Incident Response</span><span>MITRE ATT&CK</span><span>Network Analysis</span><span>Alert Investigation</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap work-section" id="work">
+      <div class="section-heading"><div><div class="section-label">03 / SELECTED WORK</div><h2>Learning by <span class="gradient-text">doing.</span></h2></div><p>Practical projects and security labs that connect concepts with real workflows.</p></div>
+      <div class="project-list">
+        <article class="project-card tilt"><div class="project-index">PROJECT / 01</div><div class="project-main"><div><h3>SOC Home Lab — SIEM Monitoring & Threat Detection</h3><p>Designed a virtual SOC lab with Wazuh SIEM and Windows/Linux endpoints for centralized log collection. Generated test events such as SSH brute-force attempts, failed logins, and suspicious PowerShell activity; mapped observations to MITRE ATT&CK and documented triage findings.</p><div class="tags"><span>Wazuh SIEM</span><span>Sysmon</span><span>Windows</span><span>Linux</span><span>MITRE ATT&CK</span></div></div><div class="project-date">NOV — DEC<br>2026</div></div><div class="project-foot"><span>DETECTION ENGINEERING / INCIDENT TRIAGE</span><span>↗</span></div></article>
+        <article class="project-card tilt"><div class="project-index">PROJECT / 02</div><div class="project-main"><div><h3>TryHackMe — Hands-on Cybersecurity Labs</h3><p>Completed 400+ hands-on labs across Blue Team, Red Team, and security learning paths. Practised monitoring, threat detection, log analysis, incident response, reconnaissance, vulnerability identification, and network traffic analysis.</p><div class="tags"><span>Blue Team</span><span>Red Team</span><span>Wireshark</span><span>PowerShell</span><span>Linux</span></div></div><div class="project-date">JAN 2026 —<br>PRESENT</div></div><div class="project-foot"><span>CONTINUOUS PRACTICE / SECURITY FUNDAMENTALS</span><span>↗</span></div></article>
+        <article class="project-card tilt"><div class="project-index">EXPERIENCE / 01</div><div class="project-main"><div><h3>Cyber Security Analyst Intern — Centri, India</h3><p>Completed introductory training in penetration testing, network analysis, and PowerShell, developing foundational knowledge of security testing, network traffic analysis, and PowerShell fundamentals.</p><div class="tags"><span>Penetration Testing</span><span>Network Analysis</span><span>PowerShell</span></div></div><div class="project-date">SEP — OCT<br>2026</div></div><div class="project-foot"><span>INTERNSHIP</span><span>↗</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap cert-section" id="certificates">
+      <div class="section-heading"><div><div class="section-label">04 / CREDENTIALS</div><h2>Certificates & <span class="gradient-text">training.</span></h2></div><p>Selected credentials. Open any certificate to view the original document.</p></div>
+      <div class="cert-grid">
+        <a class="cert-card tilt" href="assets/centri-network-analysis.pdf" target="_blank"><div class="cert-art centri-art"><span>CENTRI</span><b>NETWORK<br>ANALYSIS</b><small>CERTIFICATE OF COMPLETION</small></div><div class="cert-info"><div><h3>Introduction to Network Analysis</h3><p>Centri · 06 Aug 2026</p></div><span class="open-icon">↗</span></div></a>
+        <a class="cert-card tilt" href="assets/cisco-introduction-cybersecurity.pdf" target="_blank"><div class="cert-art cisco-art"><span>CISCO / NETWORKING ACADEMY</span><b>INTRODUCTION TO<br>CYBERSECURITY</b><small>COURSE COMPLETION</small></div><div class="cert-info"><div><h3>Introduction to Cybersecurity</h3><p>Cisco Networking Academy · 09 Aug 2026</p></div><span class="open-icon">↗</span></div></a>
+        <a class="cert-card tilt" href="assets/cisco-ethical-hacker.pdf" target="_blank"><div class="cert-art cisco-art"><span>CISCO / NETWORKING ACADEMY</span><b>ETHICAL<br>HACKER</b><small>COURSE COMPLETION</small></div><div class="cert-info"><div><h3>Ethical Hacker</h3><p>Cisco Networking Academy · 11 Aug 2026</p></div><span class="open-icon">↗</span></div></a>
+        <a class="cert-card tilt" href="assets/tryhackme-hacker-holidays.pdf" target="_blank"><div class="cert-art thm-art"><span>TRYHACKME</span><b>HACKER<br>HOLIDAYS</b><small>CERTIFICATE OF PARTICIPATION</small></div><div class="cert-info"><div><h3>Hacker Holidays</h3><p>TryHackMe · 17 Aug 2026</p></div><span class="open-icon">↗</span></div></a>
+      </div>
+    </section>
+
+    <section class="section-wrap recommendations-section" id="recommendations">
+      <div class="section-heading"><div><div class="section-label">05 / SOCIAL PROOF</div><h2>Words from the <span class="gradient-text">community.</span></h2></div><p>Recommendations shared on LinkedIn by people who have interacted with my learning and work.</p></div>
+      <div class="recommendation-grid">
+        <button class="recommendation-card" data-image="assets/recommendation-ana-maria.png" data-name="Ana Maria Pann" aria-label="View recommendation from Ana Maria Pann"><img src="assets/recommendation-ana-maria.png" alt="LinkedIn recommendation from Ana Maria Pann"><span>VIEW RECOMMENDATION ↗</span></button>
+        <button class="recommendation-card" data-image="assets/recommendation-dr-honey.png" data-name="Dr. Honey Gocher" aria-label="View recommendation from Dr. Honey Gocher"><img src="assets/recommendation-dr-honey.png" alt="LinkedIn recommendation from Dr. Honey Gocher"><span>VIEW RECOMMENDATION ↗</span></button>
+        <button class="recommendation-card" data-image="assets/recommendation-febin-sani.png" data-name="Febin Sani" aria-label="View recommendation from Febin Sani"><img src="assets/recommendation-febin-sani.png" alt="LinkedIn recommendation from Febin Sani"><span>VIEW RECOMMENDATION ↗</span></button>
+        <button class="recommendation-card" data-image="assets/recommendation-disha.png" data-name="Disha Upadhyay" aria-label="View recommendation from Disha Upadhyay"><img src="assets/recommendation-disha.png" alt="LinkedIn recommendation from Disha Upadhyay"><span>VIEW RECOMMENDATION ↗</span></button>
+      </div>
+      <p class="recommendation-note">Select a recommendation to view the full LinkedIn screenshot.</p>
+    </section>
+
+    <section class="section-wrap education-section" id="education">
+      <div class="section-label">06 / EDUCATION</div><div class="education-card"><div><span class="edu-date">JUL 2025 — PRESENT</span><h3>Bachelor of Computer Applications (BCA)</h3><p>Cyber / Computer Forensics and Counterterrorism</p><small>Indira Gandhi National Open University (IGNOU), Delhi</small></div><div class="edu-mark">BCA</div></div>
+      <div class="education-card"><div><span class="edu-date">APR 2023 — MAR 2024</span><h3>Class XII — Business / Commerce</h3><small>Kamal Model Sr. Secondary School, Delhi</small></div><div class="edu-mark">XII</div></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><div class="section-label">07 / GET IN TOUCH</div><h2>Let’s secure<br><span class="gradient-text">what matters.</span></h2><p>Interested in SOC operations, security monitoring, and entry-level cybersecurity opportunities. I’d be glad to connect.</p><div class="contact-links"><a href="mailto:k.abhishek.cyber@gmail.com">k.abhishek.cyber@gmail.com ↗</a><a href="tel:+919667686471">+91 96676 86471</a><span>New Delhi, India</span></div><div class="social-links"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a></div></div></section>
+  </main>
+  <footer><span>© 2026 ABHISHEK KUMAR</span><span>BUILT WITH CURIOSITY <b>✳</b></span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" aria-label="Close recommendation">×</button><div class="lightbox-content"><p id="lightbox-title"></p><img id="lightbox-image" src="" alt="Full LinkedIn recommendation"></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
